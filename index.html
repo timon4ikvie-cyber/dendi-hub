@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENDI HUB</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: #2b0854;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            color: #ffeb3b;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 16px;
+            width: 100%;
+            max-width: 450px;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .script-box {
+            background-color: #0d0d0d;
+            color: #00ff66;
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            white-space: nowrap;
+            overflow-x: auto;
+            margin-bottom: 12px;
+        }
+
+        .copy-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #6246ea, #3a86ff);
+            color: #ffffff;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:active {
+            opacity: 0.8;
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎮 DENDI HUB</h1>
+    <h2>🤑 Steal A Brainrot 🤑</h2>
+
+    <!-- Карточка 1 -->
+    <div class="card">
+        <div class="card-title">♠️ DENDI HUB</div>
+        <div class="script-box" id="script1">loadstring(game:HttpGet("https://raw.githubusercontent.com/api-jnkie-com/script/main/Xen-hub-Cracked.byKanye-scripts.lua"))()</div>
+        <button class="copy-btn" onclick="copyToClipboard('script1', this)">Copy Script</button>
+    </div>
+
+    <!-- Карточка 2 -->
+    <div class="card">
+        <div class="card-title">🥶 Envy Hub</div>
+        <div class="script-box" id="script2">loadstring(game:HttpGet("https://raw.githubusercontent.com/..."))()</div>
+        <button class="copy-btn" onclick="copyToClipboard('script2', this)">Copy Script</button>
+    </div>
+
+    <script>
+        function copyToClipboard(elementId, btnElement) {
+            const text = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = btnElement.innerText;
+                btnElement.innerText = 'Copied!';
+                btnElement.style.background = 'linear-gradient(90deg, #11998e, #38ef7d)';
+                
+                setTimeout(() => {
+                    btnElement.innerText = originalText;
+                    btnElement.style.background = 'linear-gradient(90deg, #6246ea, #3a86ff)';
+                }, 2000);
+            });
+        }
+    </script>
+
+</body>
+          </html>
